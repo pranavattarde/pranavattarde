@@ -27,7 +27,7 @@
 ## 01 / Who I am
 
 Hi, I'm **Pranav Attarde** — a Computer Science (AI & ML) undergrad at Vishwakarma Institute of
-Information Technology, Pune. I build full-stack products and AI-powered backend systems, not just
+Technology, Pune. I build full-stack products and AI-powered backend systems, not just
 tutorials — the kind of backend that does something genuinely hard: orchestrating agents, scoring
 risk in real time, moving money or trust between systems that don't inherently agree with each other.
 
@@ -83,7 +83,7 @@ risk in real time, moving money or trust between systems that don't inherently a
 
 [FrontWing](https://frontwing.pranavattarde.in/) · [PanCred](https://www.pancred.space/) · [HawkWatch](https://github.com/pranavattarde/HawkWatch) · [LS-Reborn](https://lsreborn-project.netlify.app/)
 
-Also shipped: **Society Maintenance Management** (AI complaint triage, RBAC, Docker) · **SR Property Advisors** (real-estate CRM/ERP) · **Bias Mitigation of LLMs** (causal-ML research) — all on [GitHub](https://github.com/pranavattarde?tab=repositories).
+More projects include [Toolkit Atlas](https://pranavattarde.github.io/composio-toolkit-atlas/), [Society Maintenance Management](https://societymaintenance.pancred.space), [SR Property Advisors](https://srpropertyadvisor.in), and [Causal Analysis and Bias Mitigation of LLMs](https://github.com/pranavattarde/Bias-Mitigation-of-LLMs-Using-Causal-Methodologies).
 
 ---
 
